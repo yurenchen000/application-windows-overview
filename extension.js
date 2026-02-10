@@ -23,7 +23,7 @@ class Extension {
 				: (activeWindow.wm_class == win.wm_class);
 		};
 
-		Main.overview.toggle();
+		//Main.overview.toggle();
 	}
 
 	disable() {
